@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "ESP32_OTA",
+			"path": "../../../../Okai/ota_can_esp_air780/ota_can_main/ESP32_OTA"
+		},
+		{
+			"name": "esp8266",
+			"path": "../../../../Okai/esp8266_o_cam/code/esp8266"
+		}
+	],
+	"settings": {}
+}
